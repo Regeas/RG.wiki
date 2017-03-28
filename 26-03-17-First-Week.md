@@ -5,6 +5,8 @@ Somkieat Wongseansuk 59130500245
 
 Pairat Areerat 59130500221
     add Image for 2 players mode.
+thanakarn narkmongkolnam 59130500212
+create class stickman2 for multiplayer mode
 
 
 
