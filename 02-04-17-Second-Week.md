@@ -4,3 +4,5 @@ Somkieat Wongseansuk 59130500245
      -Change some name and add New Mode Image(add Two Player Menu Mode)
      -Change color of main player and 2nd player to red and blue
      -Change number in difficulty
+thanakarn narkmongkolnam 59130500212
+     -fix bug when we choose normal mode after that we choose multiplayer mode but in multiplayer mode  have bot.
